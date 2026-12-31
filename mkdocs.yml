@@ -1,0 +1,6 @@
+site_name: Ou Bitong-Technical Documentation Portfolio
+site_url: https://lovinCS.github.io
+theme:
+  name: material
+nav:
+  - Home: index.md
